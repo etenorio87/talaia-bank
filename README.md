@@ -53,6 +53,6 @@ services/         Modules and services
 
 ## Conventions
 
-- Decisions live in `docs/adr/`, starting from the template `ADR-000-plantilla.md`.
+- Decisions live in `docs/adr/`, starting from the template `ADR-000-template.md`.
 - No new service without an ADR explaining which problem it solves.
 - AWS resource prefix: `talaia-`.
